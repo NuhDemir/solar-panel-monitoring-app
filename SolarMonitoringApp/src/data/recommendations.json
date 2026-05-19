@@ -1,0 +1,149 @@
+{
+  "recommendations": {
+    "high_efficiency": [
+      {
+        "id": "he1",
+        "title": "Optimum Üretim",
+        "message": "Sistem maksimum verimde çalışıyor. Paneller temiz ve hava koşulları ideal.",
+        "icon": "sun",
+        "priority": "success"
+      },
+      {
+        "id": "he2",
+        "title": "Enerji Depolama",
+        "message": "Yüksek üretim döneminde bataryaları şarj edin veya şebekeye enerji satışı yapın.",
+        "icon": "battery",
+        "priority": "info"
+      }
+    ],
+    "medium_efficiency": [
+      {
+        "id": "me1",
+        "title": "Panel Kontrolü",
+        "message": "Verimlilik ortalamanın altında. Panellerin temizliğini kontrol edin.",
+        "icon": "eye",
+        "priority": "warning"
+      },
+      {
+        "id": "me2",
+        "title": "Gölgeleme Analizi",
+        "message": "Panellerin üzerinde gölge oluşturan engeller olabilir. Çevre kontrolü yapın.",
+        "icon": "tree",
+        "priority": "warning"
+      }
+    ],
+    "low_efficiency": [
+      {
+        "id": "le1",
+        "title": "Acil Bakım",
+        "message": "Verimlilik kritik seviyede düşük. Panelleri ve kabloları kontrol edin.",
+        "icon": "warning",
+        "priority": "danger"
+      },
+      {
+        "id": "le2",
+        "title": "Teknik Destek",
+        "message": "Uzman bir teknisyenden destek almanız önerilir.",
+        "icon": "wrench",
+        "priority": "danger"
+      }
+    ],
+    "cloudy_weather": [
+      {
+        "id": "cw1",
+        "title": "Bulutlu Hava",
+        "message": "Bulutlu havalarda verim %30-50 düşebilir. Bu normal bir durumdur.",
+        "icon": "cloud",
+        "priority": "info"
+      },
+      {
+        "id": "cw2",
+        "title": "Enerji Tasarrufu",
+        "message": "Düşük üretim döneminde gereksiz tüketimi azaltmayı düşünün.",
+        "icon": "plug",
+        "priority": "info"
+      }
+    ],
+    "sunny_weather": [
+      {
+        "id": "sw1",
+        "title": "Güneşli Hava",
+        "message": "Güneşli havalar panel verimliliği için ideal. Maksimum üretim bekleniyor.",
+        "icon": "sun",
+        "priority": "success"
+      },
+      {
+        "id": "sw2",
+        "title": "Panel Açısı",
+        "message": "Yaz aylarında panel açısını 15-20° yaparak verimliliği artırabilirsiniz.",
+        "icon": "angle",
+        "priority": "info"
+      }
+    ],
+    "night_mode": [
+      {
+        "id": "nm1",
+        "title": "Gece Modu",
+        "message": "Güneş battı. Paneller sabah gün doğumuyla birlikte üretime başlayacak.",
+        "icon": "moon",
+        "priority": "info"
+      },
+      {
+        "id": "nm2",
+        "title": "Batarya Kullanımı",
+        "message": "Gece saatlerinde depolanmış enerjiyi kullanabilirsiniz.",
+        "icon": "battery",
+        "priority": "info"
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "m1",
+        "title": "Düzenli Temizlik",
+        "message": "Panelleri ayda bir kez yumuşak bez ve suyla temizleyin.",
+        "icon": "droplet",
+        "priority": "info"
+      },
+      {
+        "id": "m2",
+        "title": "Kablo Kontrolü",
+        "message": "Bağlantı kablolarını 3 ayda bir kontrol edin, gevşek bağlantı olmamalı.",
+        "icon": "cable",
+        "priority": "info"
+      },
+      {
+        "id": "m3",
+        "title": "Inverter Kontrolü",
+        "message": "Inverter üzerindeki uyarı ışıklarını düzenli olarak kontrol edin.",
+        "icon": "light",
+        "priority": "info"
+      }
+    ],
+    "seasonal": {
+      "summer": [
+        {
+          "id": "sum1",
+          "title": "Yaz Dönemi",
+          "message": "Yaz aylarında en yüksek üretim beklenir. Panel açısını optimize edin.",
+          "icon": "sun",
+          "priority": "success"
+        }
+      ],
+      "winter": [
+        {
+          "id": "win1",
+          "title": "Kış Dönemi",
+          "message": "Kışın güneş açısı düşük olduğundan verim azalır. Panel açısını artırın.",
+          "icon": "snow",
+          "priority": "info"
+        }
+      ]
+    }
+  },
+  "thresholds": {
+    "high_efficiency_min": 80,
+    "medium_efficiency_min": 50,
+    "cloudy_cloud_cover": 50,
+    "night_voltage": 1
+  }
+}
